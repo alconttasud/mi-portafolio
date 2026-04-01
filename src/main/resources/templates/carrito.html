@@ -1,0 +1,8 @@
+<h1 xmlns:th="http://www.w3.org/1999/xhtml" xmlns:th="http://www.w3.org/1999/xhtml"
+    xmlns:th="http://www.w3.org/1999/xhtml">Carrito</h1>
+
+<div th:each="p : ${carrito}">
+    <p th:text="${p.nombre}"></p>
+</div>
+
+<h3>Total: $<span th:text="${total}"></span></h3>

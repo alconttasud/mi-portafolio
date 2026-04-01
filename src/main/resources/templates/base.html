@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/productos">Productos</a>
+    <a href="/carrito">Carrito</a>
+</nav>
+
+<div class="container">
+    <div th:replace="${contenido}"></div>
+</div>
+
+</body>
+</html>

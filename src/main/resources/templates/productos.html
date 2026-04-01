@@ -1,0 +1,14 @@
+<h1 xmlns:th="http://www.w3.org/1999/xhtml" xmlns:th="http://www.w3.org/1999/xhtml"
+    xmlns:th="http://www.w3.org/1999/xhtml">Productos</h1>
+
+<div class="grid">
+    <div th:each="p : ${productos}" class="card">
+        <img th:src="@{'/img/' + ${p.imagen}}" width="100%">
+        <h3 th:text="${p.nombre}"></h3>
+        <p th:text="'$' + ${p.precio}"></p>
+
+        <a th:href="@{/carrito/agregar/{id}(id=${p.id})}" class="btn">
+            Agregar al carrito
+        </a>
+    </div>
+</div>

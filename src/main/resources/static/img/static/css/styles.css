@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.navbar {
+    background: #333;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    margin-right: 10px;
+}
+
+.grid {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.btn {
+    background: green;
+    color: white;
+    padding: 8px;
+}
